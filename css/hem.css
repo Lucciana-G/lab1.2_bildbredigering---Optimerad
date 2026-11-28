@@ -161,6 +161,7 @@ h1{
 
 .fore-efter figure img{
     width: 100%;
+    aspect-ratio: 3/4;
     height: auto;
     border-radius: 5px;
     display: block;
