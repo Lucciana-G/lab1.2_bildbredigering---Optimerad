@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/hem.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <title>Lucci Galleri</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-top site-header">
+            <div class="logo-box">
+                <img src="images/logo.svg.svg" alt="" class="logo-1" width="100" height="100">
+            </div>
+
+            <button type="button" class="menu-troggle" aria-label="Öppna menyn">☰</button>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Startsida</a></li>
+                    <li><a href="bild.html">Bildredigering</a></li>
+                    <li><a href="about.html">Om mig</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <figure class="hero">
+            <picture>
+                <source type="image/webp" srcset="images/header-400.webp 400w,
+                    images/header-800.webp 800w,
+                    images/header-1200.webp 1200w" sizes="100vw">
+
+                <img src="images/header.png" alt="Små blommor med rosa och orange färger" class="hero-img" fetchpriority="high">
+            </picture>
+        </figure>
+    </header>
+
+    <main>
+        <h1>Min bildgalleri</h1>
+
+        <section class="introduktion">
+            <h2>Om min bildgalleri</h2>
+            <p>Välkommen till min bildgalleri! I bildredigering sida kan du se några av mina redigerade bilder med
+                beskrivningar av hur ändrades dem.</p>
+            <p>Jag har använt olika tekniker för att förbättra och förändra bilderna, inklusive färgkorrigering,
+                ljusstyrka och kontrast. För program har jag använt <strong>Photopea</strong> redigeringsprogram.
+                För varje bild har jag skapat en före- och efterversion för att visa skillnaden mellan originalbilden
+                och den redigerade versionen. Jag hoppas att du gillar dem!</p>
+        </section>
+
+        <p style="text-align: center;"><strong>Här är de tre bilder innan redigering:</strong></p>
+
+        <div class="galleri">
+
+
+            <article class="bild">
+                <h2>Bild 1</h2>
+
+                <div class="fore-efter">
+                    <figure>
+                        <picture>
+                            <source type="image/webp" srcset="images/bilserie001b-400.webp 400w,
+                                images/bilserie001b-800.webp 800w,
+                                images/bilserie001b-1200.webp 1200w" sizes="(max-width: 600px) 100vw, 33vw">
+
+                            <img src="images/bilserie001b.jpg"
+                                alt="Orginalbild på en brun och vit katt med färgaade bakgrund">
+                        </picture>
+                        <figcaption>Före</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article class="bild">
+                <h2>Bild 2</h2>
+
+                <div class="fore-efter">
+                    <figure>
+                        <picture>
+                            <source type="image/webp" srcset="images/bilserie002b-400.webp 400w,
+                                images/bilserie002b-800.webp 800w,
+                                images/bilserie002b-1200.webp 1200w" sizes="(max-width: 600px) 100vw, 33vw">
+
+                            <img src="images/bilserie002b.jpg"
+                                alt="Orginalbild på en arkitektur med en finger i hörnet av bilden">
+                        </picture>
+                        <figcaption>Före</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article class="bild">
+                <h2>Bild 3</h2>
+
+                <div class="fore-efter">
+                    <figure>
+                        <picture>
+                            <source type="image/webp" srcset="images/bilserie003b-400.webp 400w,
+                                images/bilserie003b-800.webp 800w,
+                                images/bilserie003b-1200.webp 1200w" sizes="(max-width: 600px) 100vw, 33vw">
+
+                            <img src="images/bilserie003b.jpg"
+                                alt="Orginalbild på berg och en typ av långa lila rosväxter, bilden är mörkt">    
+                        </picture>
+                        <figcaption>Före</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+
+        <div class="foot-container2">
+
+            <div>
+                <p><strong>💌Maila mig:</strong></p>
+                <p><a href="mailto:mammas@bageri.se">lucci@galleri.se</a></p>
+            </div>
+
+
+            <div>
+                <p><strong>📞Ringa mig:</strong></p>
+                <p>Telefone:</p>
+                <p>010-123 45 67</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-troggle");
+        const menu = document.querySelector(".menu");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/hem.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <title>Om mig</title>
+</head>
+<body>
+    <header>
+    <div class="header-top site-header">
+        <div class="logo-box">
+            <img src="images/logo.svg.svg" alt="" class="logo-1" width="100" height="100">
+        </div>
+
+        <button type="button" class="menu-troggle" aria-label="Öppna menyn">☰</button>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="bild.html">Bildredigering</a></li>
+                <li><a href="about.html">Om mig</a></li>
+            </ul>
+        </nav>
+    </div>
+  </header>  
+
+    <main>
+        <h1>Om mig</h1>
+
+        <section class="introduktion">
+            <h2>Vem är jag?</h2>
+            <p>Hej! Jag heter Lucciana och jag är en passionerad fotograf och alla typer av konst. Jag har alltid haft ett öga för detaljer och en kärlek för att fånga ögonblick genom linsen, särskilt när det gäller att fånga naturens skönhet och snygga arkitektur.</p>
+            <p>Jag pluggar just nu Grafisk teknik för webb kurs i min program i Mittuniversitetet och jag är mycket intresserad av att utveckla mina färdigheter inom design och bildredigering.</p>
+            <p>Jag hoppas att du gillar min bildgalleri och finner inspiration i mitt arbete!</p>
+
+            <picture>
+                <source srcset="images/portrait.webp 360w" type="image/webp" sizes="360px">
+                <img src="images/portrait.png" alt="Bild på Lucciana, en tjej med mörkt lång lockigt hår och svart jacka" class="profil-bild">
+            </picture>
+            
+        </section>
+    </main>
+
+     <footer>
+
+     <div class="foot-container2">
+       
+        <div>
+        <p><strong>💌Maila mig:</strong></p>
+        <p><a href="mailto:mammas@bageri.se">lucci@galleri.se</a></p>
+       </div>
+     
+
+       <div>
+        <p><strong>📞Ringa mig:</strong></p>
+        <p>Telefone:</p>
+        <p>010-123 45 67</p>
+       </div>
+     </div>
+    </footer>
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+    //Hämtar element från DOM
+    const menubtn = document.querySelector(".menu-troggle");
+    const menu = document.querySelector(".menu");
+    //Skapar en eventlistener med funktion som öppnar och stänger menyn
+    menubtn.addEventListener("click", function(){
+    menu.classList.toggle("open")
+    });
+    </script>
+</body>
+</html>
